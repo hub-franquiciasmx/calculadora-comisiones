@@ -236,7 +236,7 @@
     y más cierres a través de la red de brokers de Tuhabi! Cada opción es diferente según la comisión y el
     tipo de transacción, es decir, si se puede o no vender a través de HabiCredit100 (HC100).<br><br>
     Para saber si puedes vender con HC100, pregúntate: <strong>¿la propiedad tiene un valor igual o menor
-    a $2,000,000 MXN, la captaste al 5% de comisión, y se puede vender con INFONAVIT?</strong> Si sí a las
+    a $2,500,000 MXN, la captaste al 5% de comisión, y se puede vender con INFONAVIT?</strong> Si sí a las
     tres, puedes usar HC100. Vender con HC100 te da <strong>1% adicional de comisión</strong> sobre el
     valor de tu negociación.
   </div>
@@ -432,7 +432,7 @@
   const VENDEDOR_PCT_C = 2;            // % vendedor fijo Escenario C (com > 5%)
   const TUHABI_PCT_EXCEDENTE = 20;     // % que se lleva Tuhabi sobre el total a pagar (Escenarios B y C)
 
-  const HC100_UMBRAL_PRECIO = 2000000; // umbral de precio para elegibilidad HC100
+  const HC100_UMBRAL_PRECIO = 2500000; // umbral de precio para elegibilidad HC100
   const HC100_COMISION_ELEGIBLE = 5;   // % de comisión requerido para elegibilidad HC100
   const HC100_INCREMENTO_MEXICO = 8;   // % incremento de precio, todo México
   const HC100_INCREMENTO_QRO = 11;     // % incremento de precio, Querétaro
@@ -510,7 +510,7 @@
       if(esElegibleHC100(precio, comision)){
         avisoTexto = 'Esta propiedad es elegible para venderse con HabiCredit100. Revisa la pestaña "Con HabiCredit100" para ver la comisión adicional.';
       } else {
-        avisoTexto = 'Negociaste una comisión del 5%, pero la propiedad NO se puede vender con INFONAVIT o vale más de $2,000,000 MXN, por lo que no aplica para HC100.';
+        avisoTexto = 'Negociaste una comisión del 5%, pero la propiedad NO se puede vender con INFONAVIT o vale más de $2,500,000 MXN, por lo que no aplica para HC100.';
       }
     } else if(comision >= COMISION_MIN && comision < COMISION_SPLIT_FIJO){
       comisionTotal = calcFila(precio, comision);
